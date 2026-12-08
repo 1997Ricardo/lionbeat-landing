@@ -288,7 +288,7 @@ button,a,summary{touch-action:manipulation}
   .method-step h3{font-size:16px}
   .method-step p{font-size:12px;line-height:1.7}
   .coach-section{grid-template-columns:1fr}
-  .coach-image{min-height:0;height:clamp(360px,112vw,500px)}
+  .coach-image{min-height:0;height:auto;aspect-ratio:4/3}
   .coach-image img{object-position:center 22%}
   .coach-image::after{background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 55%)}
   .coach-image-caption{left:20px;bottom:20px}
@@ -339,6 +339,8 @@ button,a,summary{touch-action:manipulation}
   .faq-layout{grid-template-columns:.8fr 1.2fr;gap:clamp(45px,8vw,110px)}
 }
   .program-grid{gap:12px}
+  .hero-bottom{gap:12px}
+  .hero-bottom>span:first-child{flex-wrap:wrap}
   .program-body{padding:20px 17px}
   .program-body p{font-size:12px}
   .pillar{padding-right:16px}
@@ -451,5 +453,4 @@ button,a,summary{touch-action:manipulation}
 .platform-layout,.method-layout,.faq-layout,.heading-row,.program-grid,.pricing-grid,.footer-main{min-width:0}
 .program-card,.price-card,.pillar,.platform-features article{min-width:0}
 .program-body a,.price-card .button{overflow-wrap:anywhere}
-@media (max-width:767px){.coach-image{aspect-ratio:4/3;height:auto}.hero-bottom{gap:12px}.hero-bottom>span:first-child{flex-wrap:wrap}.intro-strip-inner{min-width:0}.footer-main{grid-template-columns:1fr 1fr}}
 @media (hover:none){.button:hover,.program-card:hover{transform:none}}
