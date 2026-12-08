@@ -459,3 +459,10 @@ button,a,summary{touch-action:manipulation}
 .program-card,.price-card,.pillar,.platform-features article{min-width:0}
 .program-body a,.price-card .button{overflow-wrap:anywhere}
 @media (hover:none){.button:hover,.program-card:hover{transform:none}}
+
+
+/* Final cascade guard: keep pricing layout responsive after offer styles */
+@media (min-width:768px){
+  .pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .program-body>a{min-height:44px}
+}
