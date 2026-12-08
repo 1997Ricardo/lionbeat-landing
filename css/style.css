@@ -66,7 +66,9 @@ button{font:inherit}
 .text-action{display:inline-flex;align-items:center;gap:16px;color:#fff;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
 .text-action span{color:var(--color-red);font-size:19px;transition:transform var(--duration-fast)}
 .text-action:hover span{transform:translateY(3px)}
-:focus-visible{outline:var(--focus-ring);outline-offset:4px}\nbutton,a,summary{touch-action:manipulation}\n.button,.nav-cta,.menu-toggle{min-height:44px}
+:focus-visible{outline:var(--focus-ring);outline-offset:4px}
+button,a,summary{touch-action:manipulation}
+.button,.nav-cta,.menu-toggle{min-height:44px}
 
 /* Hero */
 .hero{position:relative;min-height:740px;height:min(940px,100svh);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:#080808;color:#fff}
@@ -253,8 +255,8 @@ button{font:inherit}
   .pillar:nth-child(3) .pillar-foot{left:0}
   .programs-section{padding-block:88px}
   .program-grid{grid-template-columns:1fr;gap:16px}
-  .program-card{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch}
-  .program-image{aspect-ratio:auto;min-height:100%;height:100%}
+  .program-card{display:grid;grid-template-columns:1fr;align-items:stretch}
+  .program-image{aspect-ratio:16/9;min-height:0;height:auto}
   .program-body{display:flex;flex-direction:column;justify-content:center;padding:22px 18px}
   .program-title-row h3{font-size:clamp(20px,5.4vw,27px)}
   .program-title-row>span{font-size:17px}
@@ -288,17 +290,22 @@ button{font:inherit}
   .footer-bottom{flex-wrap:wrap;gap:12px;font-size:7px;line-height:1.6}
   .footer-bottom span:last-child{display:none}
 }
-@media (max-width:420px){\n  :root{--gutter:18px;--section-space:76px}\n  .main-nav{padding-inline:18px}\n  .hero{min-height:660px}\n  .hero h1 .hero-final{white-space:normal}\n  .button{width:100%;max-width:100%;gap:16px}\n  .text-action{min-height:44px}\n  .program-body{padding:20px 17px}\n  .program-body p{font-size:12px}
+@media (max-width:420px){
+  :root{--gutter:18px;--section-space:76px}
+  .main-nav{padding-inline:18px}
+  .hero{min-height:660px}
+  .hero h1 .hero-final{white-space:normal}
+  .button{width:100%;max-width:100%;gap:16px}
+  .text-action{min-height:44px}
+  .program-body{padding:20px 17px}
+  .program-body p{font-size:12px}
   .hero h1{font-size:clamp(43px,11.5vw,49px)}
   .hero h1 .hero-final{font-size:.69em;white-space:normal}
   .hero-copy{padding-bottom:48px}
   .hero-lead{font-size:13px}
   .hero-bottom{font-size:6px;letter-spacing:.1em}
-  .program-card{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
-  .program-body{padding:18px 14px}
-  .program-body p{font-size:10px}
   .program-title-row h3{font-size:21px}
-  .program-tag{font-size:5px}
+  .program-tag{font-size:6px}
   .pillar{min-height:238px}
 }
 @media (min-width:768px) and (max-width:900px){
