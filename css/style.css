@@ -178,7 +178,8 @@ button,a,summary{touch-action:manipulation}
 .closing-content>p:not(.eyebrow){margin:26px 0 32px;color:rgba(255,255,255,.64);font-size:14px;line-height:1.7}
 .site-footer{background:#050505;color:#fff;border-top:1px solid var(--color-line-dark)}
 .footer-main{display:grid;grid-template-columns:1fr 1fr;gap:36px 20px;padding:48px 0}
-.footer-brand{grid-column:1/-1}\n.footer-brand img{width:148px;height:auto}
+.footer-brand{grid-column:1/-1}
+.footer-brand img{width:148px;height:auto}
 .footer-brand p{margin:19px 0 0;color:rgba(255,255,255,.44);font-size:9px;font-weight:800;letter-spacing:.17em;line-height:1.9}
 .footer-nav,.footer-contact{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .footer-label{margin-bottom:7px;color:var(--color-red);font-size:8px;font-weight:800;letter-spacing:.18em}
@@ -194,7 +195,20 @@ button,a,summary{touch-action:manipulation}
 
 /* Tablet and desktop enhancements: mobile is the default layout */
 @media (min-width:768px){
-  .footer-main{grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding:68px 0}\n  .footer-brand{grid-column:auto}\n  .pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}\n  .coach-image{height:auto;min-height:560px;aspect-ratio:4/5}\n}\n@media (min-width:768px) and (max-width:1050px){\n  .program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}\n  .heading-row{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr)}\n  .platform-layout,.faq-layout{grid-template-columns:1fr}\n  .method-layout{grid-template-columns:1fr}\n  .coach-section{grid-template-columns:1fr}\n  .coach-image{height:540px}\n  .pillars-grid{grid-template-columns:repeat(4,minmax(0,1fr))}\n
+  .footer-main{grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding:68px 0}
+  .footer-brand{grid-column:auto}
+  .pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .coach-image{height:auto;min-height:560px;aspect-ratio:4/5}
+}
+@media (min-width:768px) and (max-width:1050px){
+  .program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .heading-row{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr)}
+  .platform-layout,.faq-layout{grid-template-columns:1fr}
+  .method-layout{grid-template-columns:1fr}
+  .coach-section{grid-template-columns:1fr}
+  .coach-image{height:540px}
+  .pillars-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+
   :root{--gutter:32px}
   .nav-wrap{height:82px}
   .brand{width:126px}
@@ -312,7 +326,18 @@ button,a,summary{touch-action:manipulation}
   .program-tag{font-size:6px}
   .pillar{min-height:238px}
 }
-@media (min-width:1051px){\n  .hero{min-height:740px;height:min(940px,100svh)}\n  .heading-row{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr)}\n  .pillars-grid{grid-template-columns:repeat(4,minmax(0,1fr))}\n  .program-grid{grid-template-columns:repeat(3,minmax(0,1fr))}\n  .method-layout{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(55px,8vw,112px)}\n  .coach-section{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}\n  .coach-image{min-height:720px;height:auto}\n  .coach-content{padding:clamp(72px,8vw,112px) clamp(34px,7vw,108px)}\n  .platform-layout{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(48px,8vw,110px)}\n  .faq-layout{grid-template-columns:.8fr 1.2fr;gap:clamp(45px,8vw,110px)}\n}
+@media (min-width:1051px){
+  .hero{min-height:740px;height:min(940px,100svh)}
+  .heading-row{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr)}
+  .pillars-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .program-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .method-layout{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(55px,8vw,112px)}
+  .coach-section{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .coach-image{min-height:720px;height:auto}
+  .coach-content{padding:clamp(72px,8vw,112px) clamp(34px,7vw,108px)}
+  .platform-layout{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(48px,8vw,110px)}
+  .faq-layout{grid-template-columns:.8fr 1.2fr;gap:clamp(45px,8vw,110px)}
+}
   .program-grid{gap:12px}
   .program-body{padding:20px 17px}
   .program-body p{font-size:12px}
