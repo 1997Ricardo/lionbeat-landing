@@ -209,7 +209,10 @@ button,a,summary{touch-action:manipulation}
   :root{--gutter:20px;--section-space:88px}
   html{scroll-padding-top:72px}
   .nav-wrap{height:72px}
-  .brand{width:116px}
+  .site-header{background:rgba(8,8,8,.96);border-bottom-color:rgba(255,255,255,.12)}
+  .site-header.scrolled{background:rgba(8,8,8,.94)}
+  .brand{width:112px;height:68px;display:flex;align-items:center;overflow:hidden}
+  .brand img{width:100%;height:100%;object-fit:contain;object-position:left center}
   .menu-toggle{width:46px;height:46px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.34);background:rgba(0,0,0,.24);color:#fff;cursor:pointer}
   .menu-toggle span{width:19px;height:1px;background:#fff;transition:transform var(--duration-fast)}
   .menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}
