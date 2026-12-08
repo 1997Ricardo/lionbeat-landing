@@ -217,6 +217,11 @@ button,a,summary{touch-action:manipulation}
   .method-layout{gap:48px}
   .coach-content{padding-inline:42px}
   .coach-credentials>div{grid-template-columns:92px 1fr}
+
+
+  .bundle-panel{grid-template-columns:1fr;gap:20px}
+  .founder-panel{grid-template-columns:1fr;gap:12px}
+
 }
 
 /* Mobile */
@@ -446,10 +451,7 @@ button,a,summary{touch-action:manipulation}
 .faq-list details[open] summary::after{content:"−"}
 .faq-list details p{max-width:650px;margin:0;padding:0 30px 22px 0;color:#666;font-size:12px;line-height:1.8}
 
-@media(min-width:768px) and (max-width:1000px){
-  .bundle-panel{grid-template-columns:1fr;gap:20px}
-  .founder-panel{grid-template-columns:1fr;gap:12px}
-}
+
 
 /* Responsive safeguards */
 .platform-layout,.method-layout,.faq-layout,.heading-row,.program-grid,.pricing-grid,.footer-main{min-width:0}
